@@ -2,7 +2,7 @@
 
 **Computer Engineer** | Cloud & DevOps Enthusiast | Colombo, Sri Lanka
 
-I'm a computer engineering undergraduate with a full-stack development background, currently transitioning into **Cloud Engineering and DevOps**. I enjoy building things end-to-end — from writing clean backend code to deploying and managing infrastructure.
+I'm a computer engineering undergraduate with a full-stack development background, currently transitioning into **Cloud Engineering and DevOps**. I enjoy building things end-to-end  from writing clean backend code to deploying and managing infrastructure.
 
 ---
 
